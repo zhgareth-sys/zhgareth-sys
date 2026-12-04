@@ -5,7 +5,7 @@
 **Computational Biology · Synthetic Biology · AI-driven Pathway Design**
 
 [![Email](https://img.shields.io/badge/Email-zhangguanghao%40microcyto.cn-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zhangguanghao@microcyto.cn)
-[![GitHub](https://img.shields.io/badge/GitHub-@your--username-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/your-username)
+[![GitHub](https://img.shields.io/badge/GitHub-@zhgareth--sys-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zhgareth-sys)
 
 </div>
 
@@ -36,7 +36,6 @@ My work sits between two worlds: the reactions a cell can actually run, and the 
 
 ---
 
----
 
 ### 📫 Reach me
 
