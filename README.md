@@ -2,7 +2,7 @@
 
 # Guanghao Zhang · 张光昊
 
-**Computational Biology · Synthetic Biology · AI-driven Pathway Design**
+**AI for Science · Computational Biology · Metabolic Engineering**
 
 [![Email](https://img.shields.io/badge/Email-zhangguanghao%40microcyto.cn-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:zhangguanghao@microcyto.cn)
 [![GitHub](https://img.shields.io/badge/GitHub-@zhgareth--sys-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zhgareth-sys)
@@ -13,14 +13,14 @@
 
 ### 👋 About me
 
-I'm a computational biologist at **Microcyto (微元合成)**, Beijing, working on the design of microbial cell factories.
+I work at the intersection of AI and biology — mainly **AI for Science (AI4S)**, **computational biology**, and **metabolic engineering**.
 
-My work sits between two worlds: the reactions a cell can actually run, and the search problem of finding the right sequence of them. Instead of relying on curated experience to guess a route from a cheap substrate to a valuable product, I try to make pathway design something that can be computed — starting from the target molecule, walking backwards through candidate reactions, and landing on enzymes and genes that can be assembled and tested.
+What I care about is making biological design computable: taking problems that were traditionally solved by experience and iteration, and reframing them so a machine can search the space instead.
 
-- 🧬 **Now:** building and evaluating AI-driven retrosynthesis pipelines for metabolic pathway design
-- 🔍 **Focus:** pathway design, enzyme–reaction mining, genome-scale metabolic modeling, machine learning for biological sequences
-- 🌱 **Learning:** protein language models, structure-based enzyme function annotation
-- 💬 **Open to:** collaboration on computational strain design, benchmark datasets, and open-source tooling
+- 🧬 **Interests:** AI4S · computational biology · metabolic engineering
+- 🛠 **Building:** models and pipelines for biological design problems
+- 🌱 **Learning:** machine learning for biological data
+- 💬 **Open to:** collaboration and discussion on AI-driven research in biology
 
 ---
 
